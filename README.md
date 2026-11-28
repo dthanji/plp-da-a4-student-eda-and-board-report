@@ -33,3 +33,11 @@ Duka Electronics https://datastudio.google.com/s/miipbElyexM
 
 Board Summary
 Duka Electronics delivered strong revenue performance during H1 2026, led primarily by laptop sales and Nairobi branch operations. Analysis indicates substantial revenue concentration among a small number of products and locations. Management should continue investing in high-performing products while supporting lower-performing branches through targeted sales and marketing initiatives. Revenue trends do not indicate strong growth or decline, suggesting that product mix and branch effectiveness are likely stronger drivers of performance than timing alone.
+
+
+## Live dashboards
+
+- **Duka Electronics Sales:** https://datastudio.google.com/reporting/2f2afa3c-82bc-4c58-b45c-67dfd812d0cd/page/jlSEG
+- **Student Performance:** https://datastudio.google.com/reporting/3a678f84-bef6-4e09-a949-0dd1999ee82a/page/EnXEG
+
+See [dashboard.md](dashboard.md) for dashboard descriptions, screenshot paths and access checks.
